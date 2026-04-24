@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "bernos.control.model_control.v1",
+  "title": "BernOS Model Control Responses v1",
+  "allOf": [
+    {"$ref": "./control-envelope.schema.json"},
+    {
+      "properties": {
+        "schema_id": {"enum": ["bernos.control.load.v1", "bernos.control.select_model.v1"]},
+        "data": {"type": "object"}
+      }
+    }
+  ]
+}

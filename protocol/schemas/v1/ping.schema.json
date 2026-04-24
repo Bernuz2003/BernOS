@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "bernos.control.ping.v1",
+  "title": "BernOS PING Response v1",
+  "allOf": [
+    {"$ref": "./control-envelope.schema.json"},
+    {
+      "properties": {
+        "schema_id": {"const": "bernos.control.ping.v1"},
+        "data": {
+          "type": "object",
+          "required": ["message"],
+          "properties": {"message": {"const": "PONG"}},
+          "additionalProperties": false
+        }
+      }
+    }
+  ]
+}

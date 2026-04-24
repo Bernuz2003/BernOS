@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "bernos.control.list_tools.v1",
+  "title": "BernOS LIST_TOOLS Response v1",
+  "allOf": [
+    {"$ref": "./control-envelope.schema.json"},
+    {
+      "properties": {
+        "schema_id": {"const": "bernos.control.list_tools.v1"},
+        "data": {
+          "type": "object",
+          "required": ["total_tools", "tools"],
+          "properties": {
+            "total_tools": {"type": "integer", "minimum": 0},
+            "tools": {
+              "type": "array",
+              "items": {"$ref": "./tool-entry.schema.json"}
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    }
+  ]
+}

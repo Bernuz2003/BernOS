@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "bernos.control.list_models.v1",
+  "title": "BernOS LIST_MODELS Response v1",
+  "allOf": [
+    {"$ref": "./control-envelope.schema.json"},
+    {
+      "properties": {
+        "schema_id": {"const": "bernos.control.list_models.v1"},
+        "data": {
+          "oneOf": [
+            {
+              "type": "array",
+              "items": {"type": "object"}
+            },
+            {
+              "type": "object",
+              "properties": {
+                "models": {
+                  "type": "array",
+                  "items": {"type": "object"}
+                },
+                "routing_recommendations": {
+                  "type": "array",
+                  "items": {"type": "object"}
+                }
+              },
+              "required": ["models"],
+              "additionalProperties": true
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

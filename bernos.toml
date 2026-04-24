@@ -1,0 +1,11 @@
+# Legacy compatibility placeholder.
+#
+# The tracked runtime configuration now lives under:
+# - config/kernel/base.toml
+# - config/providers/remote_providers.toml
+#
+# Machine-local overrides should live in:
+# - config/kernel/local.toml
+# - config/env/bernos.env
+#
+# Keep secrets out of tracked files.

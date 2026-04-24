@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "bernos.control.shutdown.v1",
+  "title": "BernOS SHUTDOWN Response v1",
+  "allOf": [
+    {"$ref": "./control-envelope.schema.json"},
+    {
+      "properties": {
+        "schema_id": {"const": "bernos.control.shutdown.v1"},
+        "data": {
+          "type": "object",
+          "required": ["message"],
+          "properties": {"message": {"type": "string"}},
+          "additionalProperties": false
+        }
+      }
+    }
+  ]
+}

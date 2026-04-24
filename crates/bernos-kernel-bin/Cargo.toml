@@ -1,0 +1,11 @@
+[package]
+name = "bernos-kernel-bin"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "bernos_os_kernel"
+path = "src/main.rs"
+
+[dependencies]
+bernos-kernel = { path = "../bernos-kernel" }

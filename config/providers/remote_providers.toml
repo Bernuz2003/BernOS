@@ -1,0 +1,129 @@
+[[providers]]
+id = "openai-responses"
+backend_id = "openai-responses"
+adapter = "openai_compatible"
+label = "OpenAI"
+default_model_id = "gpt-4.1-mini"
+enabled = true
+credential_hint = "openai_responses.api_key, BERNOS_OPENAI_API_KEY oppure OPENAI_API_KEY."
+note = "Usa la Responses API nativa di OpenAI."
+
+[[providers.models]]
+id = "gpt-4.1-mini"
+label = "GPT-4.1 mini"
+context_window_tokens = 1047576
+max_output_tokens = 32768
+supports_structured_output = true
+input_price_usd_per_mtok = 0.4
+output_price_usd_per_mtok = 1.6
+
+[[providers.models]]
+id = "gpt-4.1"
+label = "GPT-4.1"
+context_window_tokens = 1047576
+max_output_tokens = 32768
+supports_structured_output = true
+input_price_usd_per_mtok = 2.0
+output_price_usd_per_mtok = 8.0
+
+[[providers]]
+id = "groq-responses"
+backend_id = "groq-responses"
+adapter = "openai_compatible"
+label = "Groq"
+default_model_id = "llama-3.3-70b-versatile"
+enabled = true
+credential_hint = "groq_responses.api_key, BERNOS_GROQ_API_KEY oppure GROQ_API_KEY."
+note = "Usa la surface OpenAI-compatible di Groq."
+
+[[providers.models]]
+id = "llama-3.3-70b-versatile"
+label = "Llama 3.3 70B Versatile"
+context_window_tokens = 131072
+max_output_tokens = 32768
+supports_structured_output = true
+input_price_usd_per_mtok = 0.59
+output_price_usd_per_mtok = 0.79
+
+[[providers.models]]
+id = "llama-3.1-8b-instant"
+label = "Llama 3.1 8B Instant"
+context_window_tokens = 131072
+max_output_tokens = 131072
+supports_structured_output = true
+input_price_usd_per_mtok = 0.05
+output_price_usd_per_mtok = 0.08
+
+[[providers.models]]
+id = "groq/compound"
+label = "compound"
+context_window_tokens = 131072
+max_output_tokens = 8192
+supports_structured_output = true
+input_price_usd_per_mtok = 0.59
+output_price_usd_per_mtok = 0.79
+
+[[providers]]
+id = "openrouter"
+backend_id = "openrouter"
+adapter = "openai_compatible"
+label = "OpenRouter"
+default_model_id = "qwen/qwen3.6-plus:free"
+enabled = true
+credential_hint = "openrouter.api_key, BERNOS_OPENROUTER_API_KEY oppure OPENROUTER_API_KEY."
+note = "Usa OpenRouter via surface OpenAI-compatible; HTTP-Referer e titolo app restano opzionali."
+
+
+[[providers.models]]
+id = "google/gemma-4-31b-it:free"
+label = "Gemma4 31B"
+context_window_tokens = 262080
+max_output_tokens = 32768
+supports_structured_output = true
+input_price_usd_per_mtok = 0.0
+output_price_usd_per_mtok = 0.0
+
+[[providers.models]]
+id = "meta-llama/llama-3.3-70b-instruct:free"
+label = "Llama3.3 70B"
+context_window_tokens = 65500
+max_output_tokens = 65500
+supports_structured_output = true
+input_price_usd_per_mtok = 0.0
+output_price_usd_per_mtok = 0.0
+
+[[providers.models]]
+id = "openai/gpt-4.1-mini"
+label = "GPT-4.1 mini"
+context_window_tokens = 1047576
+max_output_tokens = 32768
+supports_structured_output = true
+input_price_usd_per_mtok = 0.4
+output_price_usd_per_mtok = 1.6
+
+[[providers.models]]
+id = "openai/gpt-oss-120b:free"
+label = "GPT-oss-120b"
+context_window_tokens = 131072
+max_output_tokens = 131072
+supports_structured_output = true
+input_price_usd_per_mtok = 0.0
+output_price_usd_per_mtok = 0.0
+
+[[providers.models]]
+id = "nvidia/nemotron-3-super-120b-a12b:free"
+label = "NVIDIA Nemotron3"
+context_window_tokens = 262080
+max_output_tokens = 262080
+supports_structured_output = true
+input_price_usd_per_mtok = 0.0
+output_price_usd_per_mtok = 0.0
+
+[[providers.models]]
+id = "openrouter/elephant-alpha"
+label = "Elephant Alpha"
+context_window_tokens = 262080
+max_output_tokens = 32768 
+supports_structured_output = true
+input_price_usd_per_mtok = 0.0
+output_price_usd_per_mtok = 0.0

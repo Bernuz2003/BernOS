@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "bernos.control.tool_info.v1",
+  "title": "BernOS TOOL_INFO Response v1",
+  "allOf": [
+    {"$ref": "./control-envelope.schema.json"},
+    {
+      "properties": {
+        "schema_id": {"const": "bernos.control.tool_info.v1"},
+        "data": {
+          "type": "object",
+          "required": ["tool", "sandbox"],
+          "properties": {
+            "tool": {"$ref": "./tool-entry.schema.json"},
+            "sandbox": {"type": "object"}
+          },
+          "additionalProperties": false
+        }
+      }
+    }
+  ]
+}

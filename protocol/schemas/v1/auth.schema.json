@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "bernos.control.auth.v1",
+  "title": "BernOS AUTH Response v1",
+  "allOf": [
+    {"$ref": "./control-envelope.schema.json"},
+    {
+      "properties": {
+        "schema_id": {"const": "bernos.control.auth.v1"},
+        "data": {
+          "type": "object",
+          "required": ["status"],
+          "properties": {
+            "status": {"const": "ok"}
+          },
+          "additionalProperties": false
+        }
+      }
+    }
+  ]
+}

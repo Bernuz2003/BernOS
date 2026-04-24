@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "bernos.control.model_info.v1",
+  "title": "BernOS MODEL_INFO Response v1",
+  "allOf": [
+    {"$ref": "./control-envelope.schema.json"},
+    {
+      "properties": {
+        "schema_id": {"const": "bernos.control.model_info.v1"},
+        "data": {"type": "object"}
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "bernos.control.checkpoint.v1",
+  "title": "BernOS CHECKPOINT Response v1",
+  "allOf": [
+    {"$ref": "./control-envelope.schema.json"},
+    {
+      "properties": {
+        "schema_id": {"const": "bernos.control.checkpoint.v1"},
+        "data": {
+          "type": "object",
+          "required": ["message"],
+          "properties": {
+            "message": {"type": "string"}
+          },
+          "additionalProperties": false
+        }
+      }
+    }
+  ]
+}
